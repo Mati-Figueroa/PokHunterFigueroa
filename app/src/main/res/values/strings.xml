@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PokéHunter Figueroa</string>
+    <string name="nav_captura">Captura Local</string>
+    <string name="nav_safari">Safari Mundial</string>
+    <string name="nav_pokedex">Pokédex</string>
+    <string name="btn_capturar">Capturar</string>
+    <string name="btn_sonido">🔊 Sonido</string>
+    <string name="btn_stats">📊 Stats</string>
+    <string name="sin_internet">Sin conexión a internet</string>
+    <string name="sin_internet_msg">Esta aplicación requiere conexión a internet para funcionar.</string>
+    <string name="pertenece_otro">Este pokémon le pertenece a otro entrenador</string>
+    <string name="capturado_exito">¡Pokémon capturado con éxito!</string>
+    <string name="ya_capturado">Este pokémon ya fue capturado</string>
+    <string name="stats_title">Stats de %s</string>
+    <string name="ps">PS</string>
+    <string name="ataque">Ataque</string>
+    <string name="defensa">Defensa</string>
+    <string name="sp_atk">At. Especial</string>
+    <string name="sp_def">Def. Especial</string>
+    <string name="vel">Velocidad</string>
+    <string name="btn_buscar">Buscar</string>
+    <string name="hint_buscar">Nombre del Pokémon</string>
+    <string name="capturado_btn">Capturado</string>
+</resources>

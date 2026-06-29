@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#33000000">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Zona Safari / Mundo Abierto"
+        android:textColor="?attr/colorPrimary"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Pokémon del mundo (PokéAPI)"
+        android:textSize="12sp"
+        android:textColor="@android:color/darker_gray" />
+
+    <EditText
+        android:id="@+id/et_buscar_safari"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="@string/hint_buscar"
+        android:inputType="text"
+        android:padding="8dp"
+        android:background="@drawable/edittext_bg" />
+
+    <Button
+        android:id="@+id/btn_recargar_safari"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="?attr/colorSecondary"
+        android:text="Recargar Lista Mundial"
+        android:textColor="@android:color/black" />
+
+    <ProgressBar
+        android:id="@+id/progress_safari"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="16dp"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/tv_empty_safari"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:text="Cargando Pokémon aleatorios..."
+        android:textColor="@android:color/darker_gray"
+        android:textSize="14sp"
+        android:visibility="visible" />
+
+    <ListView
+        android:id="@+id/listview_safari"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        android:visibility="gone"
+        tools:listitem="@layout/item_pokemon_captura"
+        tools:visibility="visible" />
+
+</LinearLayout>

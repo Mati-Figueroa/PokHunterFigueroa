@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.PokHunterFigueroa" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#EF5350</item>
+        <item name="colorPrimaryVariant">#C62828</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FFCA28</item>
+        <item name="colorSecondaryVariant">#F9A825</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:statusBarColor">#C62828</item>
+    </style>
+
+    <style name="Theme.PokHunterFigueroa" parent="Base.Theme.PokHunterFigueroa" />
+
+    <style name="Theme.PokHunterFigueroa.Splash" parent="Theme.PokHunterFigueroa">
+        <item name="android:windowBackground">@drawable/fondo</item>
+    </style>
+</resources>

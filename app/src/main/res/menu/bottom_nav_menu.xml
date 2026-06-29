@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_captura"
+        android:icon="@drawable/ic_nav_captura"
+        android:title="@string/nav_captura" />
+    <item
+        android:id="@+id/nav_safari"
+        android:icon="@drawable/ic_nav_safari"
+        android:title="@string/nav_safari" />
+    <item
+        android:id="@+id/nav_pokedex"
+        android:icon="@drawable/ic_nav_pokedex"
+        android:title="@string/nav_pokedex" />
+</menu>

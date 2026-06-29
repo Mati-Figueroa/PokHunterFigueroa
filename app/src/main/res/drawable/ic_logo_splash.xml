@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Círculo grande blanco -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,10C32.4,10,10,32.4,10,60s22.4,50,50,50s50,-22.4,50,-50S87.6,10,60,10z" />
+
+    <!-- Mitad superior roja -->
+    <path
+        android:fillColor="#EF5350"
+        android:pathData="M60,10C32.4,10,10,32.4,10,60h100C110,32.4,87.6,10,60,10z" />
+
+    <!-- Franja central -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M10,56h100v8H10z" />
+
+    <!-- Círculo central -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,48c-6.6,0,-12,5.4,-12,12s5.4,12,12,12s12,-5.4,12,-12S66.6,48,60,48z" />
+
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M60,54c-3.3,0,-6,2.7,-6,6s2.7,6,6,6s6,-2.7,6,-6S63.3,54,60,54z" />
+</vector>
